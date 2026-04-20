@@ -47,15 +47,12 @@ All errors are handled gracefully — the agent never crashes.
 
 ### Architecture
 
-User input
-↓
-Context manager (trim history if needed)
-↓
-Streaming API call (tokens print as they arrive)
-↓
-Tool requested? → Execute tool → Send result → Loop
-↓
-Final text answer → Add to history → Wait for next input
+1. User sends a message
+2. Context manager trims history if over token budget
+3. Streaming API call opens — tokens print to terminal as they arrive
+4. If the model requests a tool — execute it, send the result back, go to step 3
+5. When the model produces a final text response — add to history
+6. Wait for next user input
 
 ### The three tools
 
