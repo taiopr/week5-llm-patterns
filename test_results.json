@@ -1,0 +1,37 @@
+[
+  {
+    "input": "I was charged twice this month",
+    "expected": "billing",
+    "got": "billing",
+    "correct": true,
+    "confidence": 0.95
+  },
+  {
+    "input": "The app crashes every time I try to export",
+    "expected": "technical",
+    "got": "technical",
+    "correct": true,
+    "confidence": 0.95
+  },
+  {
+    "input": "What are your support hours?",
+    "expected": "general",
+    "got": "general",
+    "correct": true,
+    "confidence": 0.95
+  },
+  {
+    "input": "My API key stopped working after the update",
+    "expected": "technical",
+    "got": "technical",
+    "correct": true,
+    "confidence": 0.93
+  },
+  {
+    "input": "I want to upgrade my plan",
+    "expected": "billing",
+    "got": "billing",
+    "correct": true,
+    "confidence": 0.9
+  }
+]
